@@ -21,9 +21,8 @@ public class CategoryService {
         return categoryRepository.findAll();
     }
 
-    @Transactional // readOnly 오버라이드 → 쓰기 허용
+    @Transactional
     public Category createCategory(String name) {
-        // 중복 검사: 이름이 이미 있으면 예외 발생
         categoryRepository.findByName(name)
                 .ifPresent(c -> { throw new DuplicateCategoryException(name); });
 
