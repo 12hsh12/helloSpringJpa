@@ -38,6 +38,9 @@
         .editing-badge { display: inline-block; background: #e67e22; color: white; padding: 3px 10px; border-radius: 12px; font-size: 0.8em; margin-left: 8px; vertical-align: middle; }
     </style>
 </head>
+<div style="margin-top: 50px; padding: 20px; text-align: center; border-top: 1px solid #ccc; font-weight: bold; background-color: #f8f9fa;">
+    <p th:text="${'실습 수행 일시: ' + #temporals.format(#temporals.createNow(), 'yyyy년 MM월 dd일 (E) a hh:mm:ss') + '  |  학번: 2171115  |  성명: 홍성환'}"></p>
+</div>
 <body>
 
     <h1>

@@ -30,6 +30,9 @@
         .btn-delete:hover { background: #c0392b; }
     </style>
 </head>
+<div style="margin-top: 50px; padding: 20px; text-align: center; border-top: 1px solid #ccc; font-weight: bold; background-color: #f8f9fa;">
+    <p th:text="${'실습 수행 일시: ' + #temporals.format(#temporals.createNow(), 'yyyy년 MM월 dd일 (E) a hh:mm:ss') + '  |  학번: 2171115  |  성명: 홍성환'}"></p>
+</div>
 <body>
 
     <h1>상품 상세 정보</h1>
